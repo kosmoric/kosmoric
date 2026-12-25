@@ -2,7 +2,7 @@
 
 # Kosmoric
 
-**Free, 100% offline, open-source software & AI tools.**
+**AI site & Free, 100% offline, open-source software.**
 
 Zero ads · Zero watermarks · Zero accounts · Built for privacy.
 
