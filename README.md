@@ -14,7 +14,7 @@ Zero ads · Zero watermarks · Zero accounts · Built for privacy.
 
 | Project | Description | Website | Source |
 | :--- | :--- | :--- | :--- |
-| **Cutkel** | Free, 100% offline cross-platform video editor (Windows, Android, Linux, macOS) | [Download](https://kosmoric.github.io/cutkel/) | [GitHub](https://github.com/kosmoric/cutkel) |
+| **Cutkel** | Free, 100% offline cross-platform video editor (Windows, Android, Linux,) | [Download](https://kosmoric.github.io/cutkel/) | [GitHub](https://github.com/kosmoric/cutkel) |
 | **Scankel** | Free, 100% offline cross-platform document scanner | [Download](https://kosmoric.github.io/scankel/) | [GitHub](https://github.com/kosmoric/scankel) |
 | **Kynstel** | AI platform by Kosmoric | [Visit Site](https://kynstel.pages.dev) | — |
 
