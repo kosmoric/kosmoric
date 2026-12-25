@@ -1,16 +1,26 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**kosmoric/kosmoric** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Kosmoric
 
-Here are some ideas to get you started:
+**Free, 100% offline, open-source software & AI tools.**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Zero ads · Zero watermarks · Zero accounts · Built for privacy.
+
+</div>
+
+---
+
+### Projects
+
+| Project | Description | Website | Source |
+| :--- | :--- | :--- | :--- |
+| **Cutkel** | Free, 100% offline cross-platform video editor (Windows, Android, Linux, macOS) | [Download](https://kosmoric.github.io/cutkel/) | [GitHub](https://github.com/kosmoric/cutkel) |
+| **Scankel** | Free, 100% offline cross-platform document scanner | [Download](https://kosmoric.github.io/scankel/) | [GitHub](https://github.com/kosmoric/scankel) |
+| **Kynstel** | AI platform by Kosmoric | [Visit Site](https://kynstel.pages.dev) | — |
+
+---
+
+### Core Principles
+- **Offline-First:** Desktop and mobile apps run locally on your device with zero telemetry or cloud lock-in.
+- **Minimalist Design:** Clean, distraction-free monochrome interfaces with only the tools you actually use.
+- **Open-Source:** Released under the MIT License so anyone can inspect, build, and verify the code.
